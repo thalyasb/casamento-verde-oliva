@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casamento de Cássia & Saul</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h2 class="subtitle">Nosso Casamento</h2>
+            <h1 class="main-title">Cássia & Saul</h1>
+            <p class="date">05 de Setembro de 2026</p>
+            <div id="countdown" class="countdown">
+                <div class="time-block">
+                    <span id="days">00</span>
+                    <label>Dias</label>
+                </div>
+                <div class="time-block">
+                    <span id="hours">00</span>
+                    <label>Horas</label>
+                </div>
+                <div class="time-block">
+                    <span id="minutes">00</span>
+                    <label>Min</label>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="historia" class="container sectionFade">
+            <h2 class="section-title">Nossa História</h2>
+            <div class="story-content">
+                <p>O amor é a jornada que decidimos trilhar juntos. No dia 05 de setembro, daremos o passo mais importante de nossas vidas e ficaremos imensamente felizes em ter você ao nosso lado.</p>
+            </div>
+        </section>
+
+        <section id="presentes" class="container">
+            <h2 class="section-title">Lista de Presentes</h2>
+            <p class="section-subtitle">Caso deseje nos presentear, selecionamos algumas sugestões virtuais. O valor será enviado diretamente para nossa conta via PIX.</p>
+            
+            <div class="gift-grid">
+                <!-- Gifts will be injected by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Cássia & Saul &copy; 2026</p>
+        <p>Feito com amor</p>
+    </footer>
+
+    <!-- Modal for PIX -->
+    <div id="pixModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3 id="modalGiftTitle">Presente</h3>
+            <p class="modal-price" id="modalGiftPrice">R$ 0,00</p>
+            <div class="qr-container">
+                <img id="qrCodeImage" src="" alt="QR Code PIX">
+            </div>
+            <p class="pix-instructions">Escaneie o QR Code acima ou copie o código abaixo:</p>
+            <div class="copy-paste-container">
+                <input type="text" id="pixPayload" readonly>
+                <button id="copyButton">Copiar Código</button>
+            </div>
+            <p id="copyStatus" class="copy-status"></p>
+        </div>
+    </div>
+
+    <script src="src/pix.js"></script>
+    <script src="src/main.js"></script>
+</body>
+</html>
